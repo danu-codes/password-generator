@@ -1,0 +1,110 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 450px;
+  background: #111827;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  font-size: 20px;
+}
+
+/* Input */
+.input-container {
+  margin-bottom: 15px;
+}
+
+.input-container label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.input-container input {
+  width: 90%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+/* Checkbox */
+.checkbox-container {
+  margin: 15px 0;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.checkbox-item input {
+  margin-right: 10px;
+  transform: scale(1.2);
+  accent-color: #38bdf8;
+}
+
+/* Button */
+.gen-btn {
+  width: 50%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.gen-btn:hover {
+  background: #0ea5e9;
+}
+
+.copid-to-clipboard-container input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.copy-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  position: absolute;
+  right: 10px;
+}
+
+.copy-btn:hover {
+  background: #16a34a;
+}
+
+.copid-to-clipboard-container{
+    position: relative;
+    width: 90%;
+}
