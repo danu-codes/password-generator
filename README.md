@@ -18,5 +18,10 @@ Clean and responsive UI
 React.js
 JavaScript
 CSS
+
+## 🌐 Live Demo
+
+👉https://danu-codes.github.io/password-generator/
+
 📸 Preview
 <img width="1037" height="653" alt="image" src="https://github.com/user-attachments/assets/204f510f-31c1-47a3-9c90-a8ec380c5236" />
